@@ -1,0 +1,17 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	// Each step deploys as its own Worker, so earlier steps stay live while they are graded.
+	"name": "learn-mcp-step-03",
+	"main": "src/index.ts",
+	// Created 2026-12-23 (UTC). 2026-12-21 is the newest date the pinned Wrangler runtime supports. Node.js compatibility is on by default from 2026-08-04, so no nodejs_compat flag.
+	"compatibility_date": "2026-12-21",
+	"observability": {
+		"enabled": true
+	},
+	"kv_namespaces": [
+		{
+			"binding": "NOTES",
+			"id": "f245ae46b493493ba328c3971b63c39f"
+		}
+	]
+}
